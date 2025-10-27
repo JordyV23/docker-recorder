@@ -1,0 +1,42 @@
+###
+### A complete description of a Prefect Deployment for flow 'Robot Framework Video Test Flow'
+###
+name: robot-video-deployment
+description: null
+version: 00c9552041a052cdda3685e81a15e43d
+# The work queue that will handle this deployment's runs
+work_queue_name: default
+work_pool_name: null
+tags: []
+parameters: {}
+schedule: null
+is_schedule_active: null
+infra_overrides: {}
+infrastructure:
+  type: process
+  env: {}
+  labels: {}
+  name: null
+  command: null
+  stream_output: true
+  working_dir: null
+  block_type_slug: process
+  _block_type_slug: process
+
+###
+### DO NOT EDIT BELOW THIS LINE
+###
+flow_name: Robot Framework Video Test Flow
+manifest_path: null
+storage: null
+path: C:\Users\jordy\Documents\projects\prefect\docker-recorder-test
+entrypoint: flow.py:video_test_flow
+parameter_openapi_schema:
+  title: Parameters
+  type: object
+  properties: {}
+  required: null
+  definitions: null
+timestamp: '2025-10-27T12:09:18.617054+00:00'
+triggers: []
+enforce_parameter_schema: null
